@@ -1,0 +1,23 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-gateways",
+  "name": "ccavenue",
+  "license": "mit",
+  "category": "payments",
+  "description": {
+    "name": "CCAvenue",
+    "tagline": "Accept cards, UPI, netbanking and wallets with CCAvenue.",
+    "short": "Accept cards, UPI, netbanking and wallets with CCAvenue.",
+    "long": "CCAvenue hosted checkout with AES encrypted request and response. Amount and order are verified before the invoice is marked paid."
+  },
+  "support": {
+    "homepage": "https://www.ccavenue.com/",
+    "docs_url": "https://www.ccavenue.com/"
+  },
+  "authors": [
+    {
+      "name": "Hostgrow",
+      "homepage": "https://hostgrow.in/"
+    }
+  ]
+}
